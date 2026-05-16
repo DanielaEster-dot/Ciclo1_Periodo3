@@ -11,6 +11,6 @@ while True:
 
     except ValueError:
         print("Error: Por favor, ingrese un número o '0' para terminar.")
-    except KeyboardInterrupt:
+    except:
         print("\nPrograma interrumpido por el usuario.")
 print(f"El total acumulado es: ${total}")
